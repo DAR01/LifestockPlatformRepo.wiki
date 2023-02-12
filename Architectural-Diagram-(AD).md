@@ -1,28 +1,28 @@
-# Use MQTT as communication protocol
+## Use MQTT as communication protocol
 xxxx
-## Context and Problem Statement
+### Context and Problem Statement
 What communication protocol to use?
-## Decision Drivers
+### Decision Drivers
 
     Open Data Protocol
     Lightweight
     Commonly used
     Reliable
 
-## Considered Options
+### Considered Options
 
     MQTT
     HTTP
     CoAP
 
-## Decision Outcome
+### Decision Outcome
 
 Chosen option: "MQTT", because it is lightweight, so it can work in very low bandwidth networks, MQTT allows communication between nodes in both reliable and unreliable networks.
-# Use Eclipse Mosquitto as MQTT broker
-## Context and Problem Statement
+## Use Eclipse Mosquitto as MQTT broker
+### Context and Problem Statement
 
 What MQTT broker to use?
-## Decision Drivers
+### Decision Drivers
 
     Open Source
     Commonly used
@@ -30,19 +30,19 @@ What MQTT broker to use?
     Customization options
     Available as a Docker container
 
-## Considered Options
+### Considered Options
 
     Mosquitto MQTT Broker
     HiveMQ-CE
 
-## Decision Outcome
+### Decision Outcome
 
 Chosen option: "Eclipse Mosquitto", because it is a lightweight, open-source, and easy to use MQTT broker. The biggest problem with HiveMQ-CE is that it doesn't seem to offer many customization options. While you can change the port that it runs on via the docker command, you can't change the default username and password, and you can't enable encryption. There also doesn't appear to be any sort of bridging options. It's a very basic broker that is easy to get running, but it doesn't seem to offer much in the way of customization.
-# Use mongoDB as database
-## Context and Problem Statement
+## Use mongoDB as database
+### Context and Problem Statement
 
 What database to use?
-## Decision Drivers
+### Decision Drivers
 
     Open Source
     Commonly used
@@ -50,31 +50,31 @@ What database to use?
     Available as a Docker container
     Fast queries
 
-## Considered Options
+### Considered Options
 
     mongoDB
     PostgreSQL
 
-## Decision Outcome
+### Decision Outcome
 
 Chosen option: "mongoDB", because it is faster and more scalable. Queries in NoSQL databases can be faster than SQL databases.
-# Use Amazon SQS as message queue
-## Context and Problem Statement
+## Use Amazon SQS as message queue
+### Context and Problem Statement
 
 What message queue to use?
-## Decision Drivers
+### Decision Drivers
 
     Available on AWS
     Commonly used
     Large Community
     Available as a Docker container
 
-## Considered Options
+### Considered Options
 
     Amazon SQS
     Kafka
     RabbitMQ
 
-## Decision Outcome
+### Decision Outcome
 
 Chosen option: "Amazon SQS", because it is ease of setup and to use. It is sufficient for this project.
