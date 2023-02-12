@@ -4,7 +4,7 @@ xxxx
 What xxxxxxxxxxxxxxxxxxx to use?
 ### Decision Drivers
 
-    * Open Data Protocol
+   >  * Open Data Protocol
     * Lightweight
     * Commonly used
     * Reliable
